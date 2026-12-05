@@ -5,6 +5,7 @@ const DATA_KELAS = {
   KTM1: {
     tutor: "Ms Deslina",
     siswa: [
+      { nama: "Alisian Angel Li", kode: "S2026112502605"}
       { nama: "Angelina Victoria Ng", kode: "S2026100202555" },
       { nama: "Brayen Nicholas Sung", kode: "S2026010502304" },
       { nama: "Candice", kode: "S2024080501774" },
